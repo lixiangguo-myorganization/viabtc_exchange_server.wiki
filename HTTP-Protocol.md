@@ -1,1 +1,1 @@
-![](D:\【炒虚拟币】\HTTP Protocol · viabtc_viabtc_exchange_server Wiki.png)
+![](https://pan.baidu.com/s/1bFweaq)
